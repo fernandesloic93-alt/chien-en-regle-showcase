@@ -36,6 +36,7 @@ Conçu avec [Grok Bot](https://grok.com), pour L'ami des bêtes.
 
 ## État d'avancement
 
+- En cours de développement
 - Application Expo testée sur un téléphone Pixel
 - Pas encore de testeurs
 - Pas encore sur l'App Store ni sur Google Play
